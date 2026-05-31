@@ -1,0 +1,20 @@
+This is a test file for compression.
+This is a test file for compression.
+This is a test file for compression.
+This is a test file for compression.
+
+Rust Iced GUI compression test.
+Rust Iced GUI compression test.
+Rust Iced GUI compression test.
+
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC
+
+Numbers:
+123456789123456789123456789123456789
+123456789123456789123456789123456789
+
+End of file.
+End of file.
+End of file.
